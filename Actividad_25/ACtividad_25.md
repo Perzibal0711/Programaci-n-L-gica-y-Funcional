@@ -1,0 +1,1 @@
+del codigo que hay en la pagina sobre los horarios y profesores, comparar la salida utilizando unmodelo generl y uno especializado en codigo, asi mismo, ver como responden y checar si alucionan, tambien pedirle que como lo mejoraria, o modificacia, asi mismo que haga la prueba de escritorio.
