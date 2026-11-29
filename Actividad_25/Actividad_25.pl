@@ -1,0 +1,10 @@
+:- use_module(library(clpfd)).
+
+horarios(A, B, C, D) :-
+    Profesores = [A, B, C, D],
+    Profesores ins 1..3,
+    A #\= B,
+    A #\= C,
+    B #\= D,
+    C #\= D,
+    labeling([], Profesores).
